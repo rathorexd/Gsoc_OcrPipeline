@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# HuggingFace model cache (large, re-downloadable)
+# Uncomment if you want to track model weights
+# .cache/
+
+# Environment / secrets
+.env
+
+# Test artifacts
+predictions*.txt
+*.json
+
+# OS
+.DS_Store
+Thumbs.db

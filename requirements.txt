@@ -1,0 +1,22 @@
+# Core inference
+openai>=1.0.0
+transformers>=4.40.0
+torch>=2.2.0
+accelerate>=0.27.0
+
+# Image processing
+Pillow>=10.0.0
+
+# PDF support  (requires poppler — see README for install instructions)
+pdf2image>=1.17.0
+
+# Serialisation / validation
+pydantic>=2.0.0
+sentencepiece
+
+# Evaluation (WER / CER)
+jiwer
+
+# Notebook environment
+jupyterlab
+nbformat
